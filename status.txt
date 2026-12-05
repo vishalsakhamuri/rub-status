@@ -1,4 +1,4 @@
-generated: 2026-12-05 21:05:01 UTC
+generated: 2026-12-05 21:10:01 UTC
 done:   271
 queued: 1
 failed: 0
@@ -32,12 +32,12 @@ a08-267.md
 
 -- memory --
                total        used        free      shared  buff/cache   available
-Mem:            7740         820        5833          13        1366        6920
+Mem:            7740        2850        3363          15        1822        4890
 -- top --
     ELAPSED   RSS COMMAND
-      24:56 448172 claude
- 1-12:38:20 118000 systemd-journal
- 1-12:38:15 32836 unattended-upgr
- 1-12:38:15 30260 networkd-dispat
+      00:16 1919080 node
+      29:57 513816 claude
+ 1-12:43:21 119288 systemd-journal
+      00:16 76680 npm exec tsc --
 -- disk --
-/dev/sda1        75G   48G   25G  67% /
+/dev/sda1        75G   48G   24G  67% /
