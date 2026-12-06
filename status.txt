@@ -1,4 +1,4 @@
-generated: 2026-12-06 02:40:01 UTC
+generated: 2026-12-06 02:45:01 UTC
 done:   272
 queued: 0
 failed: 0
@@ -31,12 +31,12 @@ hold:   1
 
 -- memory --
                total        used        free      shared  buff/cache   available
-Mem:            7740        1817        3522          47        2748        5923
+Mem:            7740        1634        3667         123        2862        6105
 -- top --
     ELAPSED   RSS COMMAND
-      10:54 900288 next-server (v1
-      00:12 183360 node
-      00:12 150192 node
-      10:55 129956 node
+      15:54 493340 next-server (v1
+      00:25 375648 node
+      00:26 132288 node
+      15:55 129956 node
 -- disk --
 /dev/sda1        75G   49G   24G  67% /
