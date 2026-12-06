@@ -1,4 +1,4 @@
-generated: 2026-12-06 00:25:01 UTC
+generated: 2026-12-06 00:30:01 UTC
 done:   271
 queued: 1
 failed: 0
@@ -32,12 +32,12 @@ a08-267.md
 
 -- memory --
                total        used        free      shared  buff/cache   available
-Mem:            7740        5046         564         754        3185        2694
+Mem:            7740        2064        3546          61        2491        5675
 -- top --
     ELAPSED   RSS COMMAND
-      03:59 2288352 node
-   03:44:56 659828 claude
-      19:05 583024 next-server (v1
-      00:48 205564 node
+      24:05 610336 next-server (v1
+   03:49:57 574860 claude
+      02:15 229820 node
+      02:13 140168 chrome-headless
 -- disk --
 /dev/sda1        75G   49G   24G  67% /
