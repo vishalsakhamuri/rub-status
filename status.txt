@@ -1,4 +1,4 @@
-generated: 2026-12-06 01:30:01 UTC
+generated: 2026-12-06 01:35:01 UTC
 done:   271
 queued: 1
 failed: 0
@@ -9,11 +9,6 @@ a08-267.md
 -- failed --
 
 -- log --
-       see logs/a07-266.log
-
-================================================
-  0 task(s) completed, 2 failed, 0 blocked
-  finished Fri 13 Nov 15:33
   logs in logs/  ·  tell Claude in the chat
 
   failed tasks are in tasks/failed/ — nothing was deleted:
@@ -29,15 +24,20 @@ a08-267.md
 ================================================
 
 ---- a08-267 ----  started 20:40:01
+     . build/screens/journeys: diff since f3503c72c052 touches something that could render — running fresh
+     . build: starting clean — zero orphaned servers, zero stray browsers
+     . build clean
+     . mem: build step peaked at 5225MB (cgroup MemoryCurrent, sampled every 3s)
+     . tests: starting clean — zero orphaned servers, zero stray browsers
 
 -- memory --
                total        used        free      shared  buff/cache   available
-Mem:            7740        1116        4294          47        2680        6624
+Mem:            7740        1239        4135          94        2761        6501
 -- top --
     ELAPSED   RSS COMMAND
-   04:49:57 656760 claude
- 1-17:03:20 122884 systemd-journal
- 1-17:03:15 32004 unattended-upgr
- 1-17:03:16 29364 networkd-dispat
+      02:34 537876 node
+      00:15 165156 node
+ 1-17:08:21 122888 systemd-journal
+      02:35 78612 npm exec vitest
 -- disk --
 /dev/sda1        75G   49G   24G  67% /
