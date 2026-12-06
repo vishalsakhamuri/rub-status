@@ -1,4 +1,4 @@
-generated: 2026-12-06 03:30:01 UTC
+generated: 2026-12-06 03:35:01 UTC
 done:   272
 queued: 0
 failed: 0
@@ -31,12 +31,12 @@ hold:   1
 
 -- memory --
                total        used        free      shared  buff/cache   available
-Mem:            7740        1705        3288          83        3135        6034
+Mem:            7740        1375        3615          47        3100        6364
 -- top --
     ELAPSED   RSS COMMAND
-   01:00:54 589724 next-server (v1
-      00:10 272772 chrome-headless
-      00:24 186836 node
-      00:22 141048 chrome-headless
+   01:05:54 595908 next-server (v1
+      00:03 151068 node
+   01:05:55 129956 node
+ 1-19:08:21 126536 systemd-journal
 -- disk --
 /dev/sda1        75G   49G   24G  68% /
