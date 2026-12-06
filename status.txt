@@ -1,4 +1,4 @@
-generated: 2026-12-06 02:20:02 UTC
+generated: 2026-12-06 02:25:01 UTC
 done:   272
 queued: 0
 failed: 0
@@ -8,9 +8,6 @@ hold:   1
 -- failed --
 
 -- log --
-    a07-266.md
-================================================
-================================================
   RunUrBusiness — draining the task queue
   started Sat 05 Dec 20:40
 ================================================
@@ -28,15 +25,18 @@ hold:   1
      . suite green: 3911 tests
      . mem: tests step peaked at 3329MB (cgroup MemoryCurrent, sampled every 3s)
      . screens: starting clean — zero orphaned servers, zero stray browsers
+     . screens clean: 275 screens, 30 not reachable
+     . mem: screens step peaked at 5445MB (cgroup MemoryCurrent, sampled every 3s)
+     . journeys: starting clean — zero orphaned servers, zero stray browsers
 
 -- memory --
                total        used        free      shared  buff/cache   available
-Mem:            7740        3643        1729          95        2762        4097
+Mem:            7740        1908        3463          75        2743        5831
 -- top --
     ELAPSED   RSS COMMAND
-      09:22 1368792 next-server (v1
-      01:53 953236 chrome-headless
-      09:19 456568 node
-      09:17 385640 chrome-headless
+      02:54 957700 next-server (v1
+      00:26 215008 chrome-headless
+      04:38 201620 node
+      02:51 143196 chrome-headless
 -- disk --
 /dev/sda1        75G   49G   24G  67% /
