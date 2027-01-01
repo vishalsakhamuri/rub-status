@@ -1,4 +1,4 @@
-generated: 2027-01-01 07:00:01 UTC
+generated: 2027-01-01 07:05:01 UTC
 done:   272
 queued: 0
 failed: 0
@@ -31,12 +31,12 @@ hold:   1
 
 -- memory --
                total        used        free      shared  buff/cache   available
-Mem:            7740         583        3546           4        3923        7156
+Mem:            7740         567        3555           4        3930        7172
 -- top --
     ELAPSED   RSS COMMAND
- 7-00:48:57 126132 systemd-journal
-27-22:33:16 32004 unattended-upgr
-27-22:33:16 29372 networkd-dispat
-      04:45 22944 packagekitd
+ 7-00:53:58 126164 systemd-journal
+27-22:38:16 32004 unattended-upgr
+27-22:38:16 29372 networkd-dispat
+27-22:38:27 16760 systemd
 -- disk --
 /dev/sda1        75G   49G   24G  68% /
